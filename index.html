@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Sharing Website</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1>🍲 My Recipe Sharing Website</h1>
+    </header>
+
+    <main>
+        <section id="add-recipe">
+            <h2>Add a New Recipe</h2>
+            <form id="recipeForm">
+                <input type="text" id="title" placeholder="Recipe Title" required>
+                <textarea id="ingredients" placeholder="Ingredients (comma separated)" required></textarea>
+                <textarea id="instructions" placeholder="Instructions" required></textarea>
+                <button type="submit">Add Recipe</button>
+            </form>
+        </section>
+
+        <section id="recipes">
+            <h2>All Recipes</h2>
+            <div id="recipeList"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Recipe Sharing | Built with ❤️ by Developer</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
